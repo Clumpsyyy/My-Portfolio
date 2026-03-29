@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 22px;
+  color: #0077ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #0077ff;
+}
+
+.try {
+    display:flex;
+    color: red;
+}
+/* Hero */
+.hero {
+  /* display: flex; */
+  text-align: left;
+  margin-left: 300px;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero span {
+  color: #0077ff;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 18px;
+  color: gray;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  background: #0077ff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 10px;
+  display: inline-block;
+}
+
+.btn-outline {
+  border: 2px solid #0077ff;
+  color: #0077ff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.btn:hover {
+  background: #005fcc;
+}
+.techstack {
+    display: flex;
+    align-items: end;
+}
+
+.carousel {
+  overflow: hidden;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 12px;
+  padding: 20px 0;
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.carousel-track {
+  display: flex;    
+  gap: 30px;
+  animation: scroll 10s linear infinite;
+}
+
+.carousel-track img {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+}
+
+/* Animation */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Sections */
+.section {
+  padding: 70px 50px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+/* Projects */
+.project-box {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  background: #0077ff;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

@@ -1,0 +1,29 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Portfolio,,</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <app-root>
+    <!-- <input type="email" [formField]="loginform.email"/>
+    <input type="password" [formField]="loginform.email"/> -->
+    <form>
+      <label>
+        Email: <input type="email" [formField]="loginForm.email" />
+      </label>
+
+       <label>
+        Password: <input type="password" [formField]="loginForm.password" />
+      </label>
+
+      <p> Hi {{ loginForm.email().value() }} ! </p>
+      <p> Password Length: {{ loginForm.password().value().length }} ! </p>
+    </form>
+</app-root>
+</body>
+</html>
